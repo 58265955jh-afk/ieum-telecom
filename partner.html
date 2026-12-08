@@ -1431,7 +1431,7 @@ section[id]{scroll-margin-top:92px}
       '성함: ' + d.name,
       '연락처: ' + d.phone,
       '지역: ' + d.region,
-      '업종: ' + d.kind
+      '현재 상황: ' + d.kind
     ];
     if (d.msg) lines.push('문의: ' + d.msg);
     lines.push('(이음통신 개통 파트너 · partner.html)');
@@ -1478,7 +1478,7 @@ section[id]{scroll-margin-top:92px}
       alert('연락처를 정확히 입력해 주세요.'); document.getElementById('f-phone').focus(); return;
     }
     if (!region) { alert('지역을 선택해 주세요.'); document.getElementById('f-region').focus(); return; }
-    if (!kindEl) { alert('현재 업종을 선택해 주세요.'); return; }
+    if (!kindEl) { alert('현재 상황을 선택해 주세요.'); return; }
     if (!agree) { alert('상담을 위한 개인정보 수집에 동의해 주세요.'); document.getElementById('f-agree').focus(); return; }
 
     var body = buildMessage({ name: name, phone: phone, region: region, kind: kindEl.value, msg: msg });

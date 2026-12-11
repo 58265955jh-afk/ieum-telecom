@@ -436,6 +436,22 @@ section[id]{scroll-margin-top:92px}
 .toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--navy);color:#fff;font-size:13.5px;font-weight:600;padding:12px 20px;border-radius:999px;box-shadow:0 16px 40px rgba(6,26,49,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s var(--ease);z-index:200}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+/* ---------- column teaser ---------- */
+.home-col{display:grid;grid-template-columns:340px 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-1);transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .28s var(--ease)}
+.home-col:hover{transform:translateY(-3px);box-shadow:var(--sh-2);border-color:#C9DCEE}
+.home-col-img{position:relative;min-height:236px;background:var(--navy)}
+.home-col-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.home-col-body{padding:30px 34px;display:flex;flex-direction:column;gap:12px}
+.home-col-meta{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted)}
+.home-col-meta b{font-family:var(--f-en);font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mint-deep);background:var(--mint-soft);border-radius:5px;padding:3px 8px}
+.home-col h3{font-size:clamp(19px,2vw,23px);line-height:1.45;letter-spacing:-.04em}
+.home-col p{font-size:14.5px;line-height:1.78;color:#4B6178}
+.home-col-more{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--blue)}
+.home-col-more svg{width:15px;height:15px;transition:transform .22s var(--ease)}
+.home-col:hover .home-col-more svg{transform:translateX(3px)}
+@media (max-width:1120px){.nav a{padding:9px 9px;font-size:14px}}
+@media (max-width:760px){.home-col{grid-template-columns:1fr}.home-col-img{min-height:0;aspect-ratio:16/10}.home-col-body{padding:22px}}
+
 /* ---------- reveal ---------- */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -572,6 +588,7 @@ section[id]{scroll-margin-top:92px}
       <a href="#sim">유심 가이드</a>
       <a href="#hours">운영 시간</a>
       <a href="#faq">자주 묻는 질문</a>
+      <a href="column.html">칼럼</a>
     </nav>
 
     <div class="head-actions">
@@ -593,6 +610,7 @@ section[id]{scroll-margin-top:92px}
       <a href="#sim">유심 가이드 <span>03</span></a>
       <a href="#hours">운영 시간·지역 <span>04</span></a>
       <a href="#faq">자주 묻는 질문 <span>05</span></a>
+      <a href="column.html">칼럼·소식 <span>06</span></a>
       <a class="btn btn-kakao" href="http://pf.kakao.com/_IxdxlxiX" target="_blank" rel="noopener">카카오톡으로 상담하기</a>
     </div>
   </div>
@@ -1001,6 +1019,33 @@ section[id]{scroll-margin-top:92px}
         </details>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ===== column ===== -->
+<section class="sec alt" id="column">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-tag">Column</span>
+      <h2>부산 생활정보부터 개통 이야기까지,<br><em>직접 확인해서</em> 적습니다</h2>
+      <p class="sec-lead">나들이 코스처럼 바로 쓰는 정보와 선불폰 개통에서 자주 막히는 부분을, 운영시간·요금·절차를 확인해 홈페이지 칼럼에 정리해 올립니다.</p>
+    </div>
+
+    <a class="home-col rv" href="column/2026-12-11-songdo-winter.html">
+      <div class="home-col-img">
+        <img src="assets/column/2026-12-11-songdo-cablecar.jpg" alt="노을 진 송도 바다 위로 지나가는 해상케이블카" width="1200" height="800" loading="lazy">
+      </div>
+      <div class="home-col-body">
+        <div class="home-col-meta">
+          <b>칼럼 1호</b><span>생활정보</span><span>2026-12-11</span>
+        </div>
+        <h3>부산 12월 가볼만한곳 송도 겨울 바다·산책 코스 3곳</h3>
+        <p>송도구름산책로·송도해상케이블카·암남공원을 반나절 동선으로 묶고, 12월 운영시간·요금·휴무일과 지금 통제 중인 해안산책로 구간까지 정리했습니다.</p>
+        <span class="home-col-more">칼럼 읽기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </div>
+    </a>
   </div>
 </section>
 
